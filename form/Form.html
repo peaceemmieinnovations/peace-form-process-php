@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="formstlye.css">
+  <link rel="stylesheet" href="form.js">
+</head>
+<body>
+
+  <div class="ambient">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+  </div>
+
+  <main class="page">
+
+    <!-- Left panel -->
+    <aside class="side">
+      <div class="side-content">
+        <div class="logo">✦ Studio</div>
+        <h1 class="side-title">Say<br><em>hello.</em></h1>
+        <p class="side-sub">We read every message and reply within one business day.</p>
+        <div class="side-divider"></div>
+        <address class="contact-info">
+          <a href="mailto:hello@studio.co">hello@studio.co</a>
+          <a href="tel:+18001234567">+1 800 123 4567</a>
+        </address>
+      </div>
+      <svg class="side-deco" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="150" cy="150" r="120" stroke="currentColor" stroke-width="0.5" stroke-dasharray="4 8"/>
+        <circle cx="150" cy="150" r="80"  stroke="currentColor" stroke-width="0.5" stroke-dasharray="2 6"/>
+        <circle cx="150" cy="150" r="40"  stroke="currentColor" stroke-width="0.5"/>
+        <line x1="30"  y1="150" x2="270" y2="150" stroke="currentColor" stroke-width="0.5" stroke-dasharray="3 5"/>
+        <line x1="150" y1="30"  x2="150" y2="270" stroke="currentColor" stroke-width="0.5" stroke-dasharray="3 5"/>
+      </svg>
+    </aside>
+
+    <!-- Right panel -->
+    <section class="form-panel">
+      <div class="form-wrap">
+
+        <div class="form-header" id="formHeader">
+          <span class="step-label">Contact Form</span>
+          <h2>Get in touch</h2>
+        </div>
+
+        <form id="contactForm" novalidate action="process.php" method="POST">
+          <div class="field">
+            <input type="text" id="name" name="name" placeholder=" " required autocomplete="name"/>
+            <label for="name">Your Name</label>
+          </div>
+
+          <div class="field">
+            <input type="email" id="email" name="email" placeholder=" " required autocomplete="email"/>
+            <label for="email">Email Address</label>
+          </div>
+
+          <div class="field">
+            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span class="btn-label">Send Message</span>
+            <span class="btn-icon">→</span>
+            <span class="btn-loader"></span>
+          </button>
+        </form>
+
+        <!-- Success -->
+        <div class="success" id="successState">
+          <div class="success-icon">✦</div>
+          <h3>Message sent!</h3>
+          <p>Thanks for reaching out. We'll get back to you soon.</p>
+          <button class="btn-reset" id="resetBtn">Send another →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+<script src="form.js"></script>
